@@ -3,7 +3,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { ArcadeRenderer } from 'pacman-contribution-graph';
 
-const GAMES = ['pacman', 'snake', 'tetris', 'breakout', 'galaga', 'bomberman', 'puzzle-bobble', 'minesweeper'];
+const GAMES = ['galaga'];
 const THEMES = { light: 'github', dark: 'github-dark' };
 
 const username = process.env.GITHUB_USER;

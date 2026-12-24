@@ -33,89 +33,12 @@ class Umut extends Developer {
 
 ## 🕹️ Oyun salonu
 
-Katkı grafiğim her gün yeniden bir oyun sahasına dönüşüyor.
-
-### 👻 Pac-Man
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Umutters/Umutters/output/pacman-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Umutters/Umutters/output/pacman-light.svg" alt="Katkı grafiğimi yiyen Pac-Man" width="100%" />
-</picture>
-
-### 🐍 Yılan
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Umutters/Umutters/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Umutters/Umutters/output/snake-light.svg" alt="Katkı grafiğimi yiyen yılan" width="100%" />
-</picture>
-
-**Diğer oyunlar için tıkla 👇**
-
-<details>
-<summary><b>🟪 Tetris</b></summary>
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Umutters/Umutters/output/tetris-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Umutters/Umutters/output/tetris-light.svg" alt="Katkı grafiğimde Tetris" width="100%" />
-</picture>
-
-</details>
-
-<details>
-<summary><b>🚀 Galaga</b></summary>
-<br/>
+Katkı grafiğim her gün yeniden bir Galaga sahnesine dönüşüyor. 🚀
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Umutters/Umutters/output/galaga-dark.svg" />
   <img src="https://raw.githubusercontent.com/Umutters/Umutters/output/galaga-light.svg" alt="Katkı grafiğimde Galaga" width="100%" />
 </picture>
-
-</details>
-
-<details>
-<summary><b>🧱 Breakout</b></summary>
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Umutters/Umutters/output/breakout-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Umutters/Umutters/output/breakout-light.svg" alt="Katkı grafiğimde Breakout" width="100%" />
-</picture>
-
-</details>
-
-<details>
-<summary><b>💣 Bomberman</b></summary>
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Umutters/Umutters/output/bomberman-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Umutters/Umutters/output/bomberman-light.svg" alt="Katkı grafiğimde Bomberman" width="100%" />
-</picture>
-
-</details>
-
-<details>
-<summary><b>🫧 Puzzle Bobble</b></summary>
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Umutters/Umutters/output/puzzle-bobble-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Umutters/Umutters/output/puzzle-bobble-light.svg" alt="Katkı grafiğimde Puzzle Bobble" width="100%" />
-</picture>
-
-</details>
-
-<details>
-<summary><b>💠 Mayın Tarlası</b></summary>
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Umutters/Umutters/output/minesweeper-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Umutters/Umutters/output/minesweeper-light.svg" alt="Katkı grafiğimde Mayın Tarlası" width="100%" />
-</picture>
-
-</details>
 
 ## 🛠️ Teknolojiler
 
