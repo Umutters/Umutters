@@ -2,10 +2,7 @@
 
 # Selamlar, ben Umut! 👋
 
-**Yazılım Mühendisliği Öğrencisi · Mobil Geliştirici**
-
-Flutter ile mobil uygulamalar geliştiriyor, yapay zekayı gerçek ürünlere bağlamayı seviyorum.<br/>
-Bugünlerde bitki teşhisinden 2D oyuna uzanan birkaç proje üzerinde çalışıyorum.
+<img src="assets/typing.svg" alt="Flutter ile mobil uygulamalar geliştiriyorum, yapay zekayı gerçek ürünlere bağlıyorum" />
 
 <a href="https://www.linkedin.com/in/umut-kayg%C4%B1s%C4%B1z-15094b205/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:umutkaygisiz61@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
@@ -13,42 +10,112 @@ Bugünlerde bitki teşhisinden 2D oyuna uzanan birkaç proje üzerinde çalış�
 
 </div>
 
-## 🔭 Şu sıralar üzerinde çalıştıklarım
+## 🙋‍♂️ Ben kimim?
 
-> 🔒 Bu projelerin kaynak kodu şimdilik kapalı.
+Yazılım mühendisliği öğrencisiyim ve en çok mobil tarafta vakit geçiriyorum. Bir fikri telefonda çalışan, kullanması keyifli bir uygulamaya dönüştürmek işin en sevdiğim kısmı.
 
-| Proje | Ne yapıyor? | Teknolojiler |
-| :--- | :--- | :--- |
-| 🌱 **PlantCare AI** | Bitki fotoğrafından olası hastalıkları değerlendiren bakım asistanı. Domates yaprağı için kendi modelimi de eğitiyorum. | Flutter, FastAPI, Gemini, Python |
-| 🧘 **Rewire** | Ekran süresi ve dijital alışkanlık yönetimi: uygulama limitleri, site filtresi, istatistikler. | Flutter, Riverpod, Kotlin, Firebase |
-| 📥 **SaveIt** | Reels, hikaye ve gönderi kaydetme uygulaması; yerel medya kitaplığı ve abonelik sistemi içeriyor. | Flutter, Clean Architecture, Cloudflare Workers |
-| 🎮 **2D aksiyon oyunu** | Ritim mekanikleri, kılıçlı dövüş ve boss bölümü olan 2D platform oyunu (prototip). | Unity, C# |
-| 🕹️ **Gamify** | IGDB verisiyle oyun keşfetme, arama ve favorilere ekleme uygulaması. | Flutter, BLoC, Supabase, Dio |
-| 🌐 **Kişisel portfolyo** | Three.js ile 3D sahneli portfolyo sitem. | Next.js, React, TypeScript, Three.js |
+```dart
+class Umut extends Developer {
+  final rol = 'Yazılım Mühendisliği Öğrencisi & Mobil Geliştirici';
+  final anaDil = 'Dart';
+  final ilgiAlanlari = ['Mobil', 'Yapay zeka', 'Web', 'Oyun geliştirme'];
+  final prensipler = ['Temiz kod', 'SOLID', 'Clean Architecture'];
+
+  @override
+  String motto() => 'Önce çalışsın, sonra güzelleşsin.';
+}
+```
+
+- 📱 **Mobil:** Flutter ile düzenli mimarili, akıcı uygulamalar geliştiriyorum. Gerektiğinde Kotlin ile native tarafa da iniyorum.
+- 🧠 **Yapay zeka:** Modellerin yalnızca ne tahmin ettiğiyle değil, neden öyle tahmin ettiğiyle de ilgileniyorum (XAI).
+- 🌐 **Web ve backend:** Next.js ile arayüz, Node.js ve FastAPI ile API geliştiriyorum.
+- 🎮 **Oyun:** Unity ve C# ile 2D oyun mekanikleri deniyorum.
+
+## 🕹️ Oyun salonu
+
+Katkı grafiğim her gün yeniden bir oyun sahasına dönüşüyor.
+
+### 👻 Pac-Man
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Umutters/Umutters/output/pacman-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Umutters/Umutters/output/pacman-light.svg" alt="Katkı grafiğimi yiyen Pac-Man" width="100%" />
+</picture>
+
+### 🐍 Yılan
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Umutters/Umutters/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Umutters/Umutters/output/snake-light.svg" alt="Katkı grafiğimi yiyen yılan" width="100%" />
+</picture>
+
+**Diğer oyunlar için tıkla 👇**
 
 <details>
-<summary><b>Diğer kapalı kaynak projelerim</b></summary>
+<summary><b>🟪 Tetris</b></summary>
 <br/>
 
-| Proje | Ne yapıyor? | Teknolojiler |
-| :--- | :--- | :--- |
-| ✅ **Umutters Todo** | Çevrimdışı çalışan, Google hesabıyla eşitlenen görev, takvim ve odak uygulaması. | Flutter, Riverpod, Drift, Firebase |
-| 🔐 **Umutters Pass** | Şifreli yerel kasası ve otomatik doldurma desteği olan Android parola yöneticisi. | Kotlin, Jetpack Compose, Android Keystore |
-| 📋 **TaskBuddy** | Ekipler için görev ve proje yönetimi: mobil uygulama ve REST API. | Flutter, Cubit, Express, Prisma |
-| 🚁 **İHA kontrol arayüzü** | Gerçek zamanlı telemetri ve uçuş kontrolü sunan masaüstü arayüzü. | Python, PyQt5, ROS, MAVROS |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Umutters/Umutters/output/tetris-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Umutters/Umutters/output/tetris-light.svg" alt="Katkı grafiğimde Tetris" width="100%" />
+</picture>
 
 </details>
 
-## 🚀 Açık kaynak projelerim
+<details>
+<summary><b>🚀 Galaga</b></summary>
+<br/>
 
-| Proje | Ne yapıyor? | Teknolojiler |
-| :--- | :--- | :--- |
-| ⏳ [**FortuneFlow AI**](https://github.com/Umutters/BTK-HACKATHON-2026) | Finansal geleceği simüle eden, oyunlaştırılmış bütçe uygulaması. BTK Hackathon 2026 için geliştirildi. | Flutter, Supabase, Gemini |
-| 🧬 [**Gut Microbiome XAI**](https://github.com/Umutters/gut-microbiome-xai-anaylsis) | Bağırsak mikrobiyomu verisiyle Tip 2 diyabet tahmini ve model kararlarının açıklanması. | Python, scikit-learn, SHAP |
-| 😴 [**Sürücü Uyuklama Tespiti**](https://github.com/Umutters/S-r-c--Uyuklama-Tespiti) | Webcam görüntüsünden PERCLOS yöntemiyle gerçek zamanlı uyuklama uyarısı. | MATLAB, Computer Vision |
-| ✍️ [**El Yazısı Rakam Tanıma**](https://github.com/Umutters/el-yazisi-tanima-matlab) | 0-9 arası el yazısı rakamları tanıyan yapay sinir ağı. | MATLAB |
-| 🚗 [**Rent a Car**](https://github.com/Umutters/rent_a_car) | Arama, favori ve rezervasyon akışı olan araç kiralama uygulaması. | Flutter, Supabase |
-| 💰 [**Money Saver**](https://github.com/Umutters/Money-Saver) | Gelir, gider ve bakiye takibi. | Flutter, Provider, SQLite |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Umutters/Umutters/output/galaga-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Umutters/Umutters/output/galaga-light.svg" alt="Katkı grafiğimde Galaga" width="100%" />
+</picture>
+
+</details>
+
+<details>
+<summary><b>🧱 Breakout</b></summary>
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Umutters/Umutters/output/breakout-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Umutters/Umutters/output/breakout-light.svg" alt="Katkı grafiğimde Breakout" width="100%" />
+</picture>
+
+</details>
+
+<details>
+<summary><b>💣 Bomberman</b></summary>
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Umutters/Umutters/output/bomberman-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Umutters/Umutters/output/bomberman-light.svg" alt="Katkı grafiğimde Bomberman" width="100%" />
+</picture>
+
+</details>
+
+<details>
+<summary><b>🫧 Puzzle Bobble</b></summary>
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Umutters/Umutters/output/puzzle-bobble-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Umutters/Umutters/output/puzzle-bobble-light.svg" alt="Katkı grafiğimde Puzzle Bobble" width="100%" />
+</picture>
+
+</details>
+
+<details>
+<summary><b>💠 Mayın Tarlası</b></summary>
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Umutters/Umutters/output/minesweeper-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Umutters/Umutters/output/minesweeper-light.svg" alt="Katkı grafiğimde Mayın Tarlası" width="100%" />
+</picture>
+
+</details>
 
 ## 🛠️ Teknolojiler
 
