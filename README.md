@@ -33,8 +33,6 @@ class Umut extends Developer {
 
 ## 🕹️ Oyun salonu
 
-Katkı grafiğim her gün yeniden bir Galaga sahnesine dönüşüyor. 🚀
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Umutters/Umutters/output/galaga-dark.svg" />
   <img src="https://raw.githubusercontent.com/Umutters/Umutters/output/galaga-light.svg" alt="Katkı grafiğimde Galaga" width="100%" />
